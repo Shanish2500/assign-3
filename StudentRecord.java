@@ -24,7 +24,7 @@ public class StudentRecord {
 		System.out.println(studentMarks);
 	}
 	public static void main(String[] args) {
-		StudentRecord obj1 = new StudentRecord(1,"sherin",89);
+		StudentRecord obj1 = new StudentRecord(1,"shanish",100);
 		StudentRecord obj2 = new StudentRecord(obj1);
 	
 		
