@@ -7,7 +7,7 @@ public class BankAccount {
 	
 	BankAccount(){
 		accountNumber = 1001;
-		holderName = "Priya";
+		holderName = "Shanish";
 		balance = 5000.0;
 	}
 	
