@@ -25,7 +25,7 @@ public class Employee {
 	}
 	
 	public static void main(String[] args) {
-		Employee obj1 = new Employee(100,"sherin",60000.0);
+		Employee obj1 = new Employee(100,"shanish",60000.0);
 		Employee obj2 = new Employee(102,"manish",50000.0);
 		Employee obj3 = new Employee(103,"shizara",20000.0);
 		
